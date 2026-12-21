@@ -1,5 +1,9 @@
 # Classroom Clarity RAG
 
+![Status: Deprecated](https://img.shields.io/badge/status-deprecated%20%C2%B7%202026--12--20-lightgrey)
+
+> **Deprecated on December 20, 2026.** This experiment is no longer maintained, and its hosted demo has been shut down. It was built on LLM models that newer releases have since replaced. The code stays here for reference. Write-up: https://labs.jking.ai/projects/classroom-clarity-rag
+
 A semantic Q&A API for school documents, powered by Retrieval-Augmented Generation (RAG).
 
 Teachers, administrators, and parents can ask natural-language questions about school handbooks, curriculum maps, and policy documents — and get grounded answers with source citations.
